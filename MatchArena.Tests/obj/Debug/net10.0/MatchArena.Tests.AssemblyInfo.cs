@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MatchArena.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8482ce9872e4cdb2ce97dd4a041f6d05f07f3395")]
 [assembly: System.Reflection.AssemblyProductAttribute("MatchArena.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MatchArena.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

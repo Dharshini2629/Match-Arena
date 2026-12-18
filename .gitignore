@@ -1,0 +1,8 @@
+.vs/
+**/bin/
+**/obj/
+**/TestResults/
+**/CoverageReport/
+*.user
+*.suo
+*.trx
